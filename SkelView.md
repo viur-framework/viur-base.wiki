@@ -1,5 +1,3 @@
-# SkelView #
-
 skelview.html provides collection of macros used for ViUR skeleton rendering in Jinja2/HTML.
 
 ## Available macros ##
