@@ -1,4 +1,4 @@
-skelview.html provides collection of macros used for ViUR skeleton rendering in Jinja2/HTML.
+The macro file [skelview.html](https://github.com/viur-framework/base/blob/master/deploy/html/macros/skelview.html) provides collection of macros used for ViUR skeleton rendering in Jinja2/HTML.
 
 ## Available macros ##
 
