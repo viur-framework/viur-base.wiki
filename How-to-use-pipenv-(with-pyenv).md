@@ -1,0 +1,21 @@
+## Installation
+Install pipenv and pyenv like in [these scripts](https://github.com/viur-framework/awesome-viur#tutorials--examples)
+
+
+## Set-Up a virtualenv from a Pipfile
+```sh
+$ pipenv install
+```
+
+
+## Use the virtualenv shell:
+```sh
+$ pipenv shell
+```
+
+## Run a command inside the virtualenv 
+like the local development sever with the [viur-cli](https://github.com/viur-framework/viur-cli):
+```sh
+$ pipenv run viur run
+```
+(Excecute `viur run` with pipenv)
