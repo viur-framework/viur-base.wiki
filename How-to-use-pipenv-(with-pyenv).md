@@ -6,6 +6,11 @@ Install pipenv and pyenv like in [these scripts](https://github.com/viur-framewo
 ```sh
 $ pipenv install
 ```
+## Install dependency for development
+```sh
+$ pipenv install -e path_to_package
+```
+_Hint: `-e` is the shothand of `--editable`._
 
 
 ## Use the virtualenv shell:
