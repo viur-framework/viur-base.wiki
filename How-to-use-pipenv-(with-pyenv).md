@@ -24,3 +24,11 @@ like the local development sever with the [viur-cli](https://github.com/viur-fra
 $ pipenv run viur run
 ```
 (Excecute `viur run` with pipenv)
+
+
+## Create a new env and ignore parent
+```sh
+PIPENV_NO_INHERIT=True pipenv --python 3.9
+```
+
+
